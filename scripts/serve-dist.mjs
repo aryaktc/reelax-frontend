@@ -2,7 +2,7 @@ import { createServer } from 'node:http';
 import { createReadStream, existsSync } from 'node:fs';
 import { extname, join, normalize } from 'node:path';
 
-const port = Number(process.env.PORT || 4173);
+const port = Number(process.env.PORT || 3000);
 const root = join(process.cwd(), 'dist');
 
 const mimeTypes = {

@@ -39,6 +39,14 @@ Open the local URL printed by Vite.
 npm run build
 ```
 
+## Preview Built App
+
+```bash
+npm run serve:dist
+```
+
+Open `http://127.0.0.1:3000`.
+
 ## Notes
 
 - The page is decomposed into layout, form, summary, and reusable common components.
