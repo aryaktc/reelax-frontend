@@ -27,6 +27,7 @@ createServer((request, response) => {
 
   response.writeHead(200, {
     'Content-Type': mimeTypes[extname(target)] || 'application/octet-stream',
+    'Cache-Control': 'no-store',
   });
   createReadStream(target).pipe(response);
 }).listen(port, '127.0.0.1', () => {

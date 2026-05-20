@@ -1,3 +1,4 @@
+import React from 'react';
 import { SearchIcon } from './Icons.jsx';
 
 export default function SearchInput({ placeholder }) {

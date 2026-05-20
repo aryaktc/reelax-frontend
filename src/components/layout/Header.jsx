@@ -1,3 +1,4 @@
+import React from 'react';
 import IconButton from '../common/IconButton.jsx';
 import SearchInput from '../common/SearchInput.jsx';
 import { BellIcon, CrownIcon, MenuIcon, PlusIcon, UserIcon } from '../common/Icons.jsx';

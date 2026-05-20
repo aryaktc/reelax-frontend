@@ -1,3 +1,5 @@
+import React from 'react';
+
 export default function CouponOption({ coupon, checked, onChange }) {
   return (
     <label className={`coupon-option ${checked ? 'is-selected' : ''}`}>

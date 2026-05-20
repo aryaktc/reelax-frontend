@@ -1,3 +1,5 @@
+import React from 'react';
+
 export default function SelectField({ label, value, placeholder, options, onChange }) {
   return (
     <label className="field select-field">

@@ -1,3 +1,4 @@
+import React from 'react';
 import Button from '../common/Button.jsx';
 import { ChevronDownIcon, TagIcon, WalletIcon } from '../common/Icons.jsx';
 import CouponOption from './CouponOption.jsx';

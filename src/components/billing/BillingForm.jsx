@@ -1,3 +1,4 @@
+import React from 'react';
 import Button from '../common/Button.jsx';
 import SelectField from './SelectField.jsx';
 import TextField from './TextField.jsx';
